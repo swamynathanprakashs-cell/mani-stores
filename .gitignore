@@ -1,0 +1,16 @@
+# Django
+__pycache__/
+*.pyc
+db.sqlite3
+.env
+venv/
+
+# Android
+.gradle/
+build/
+local.properties
+.idea/
+
+# General
+.DS_Store
+Thumbs.db
